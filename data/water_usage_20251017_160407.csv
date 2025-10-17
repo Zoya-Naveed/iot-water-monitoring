@@ -1,0 +1,2 @@
+timestamp,flow_rate,pressure,total_usage,leak_detected
+2025-10-17 15:04:07.544291,1.57,1.66,265.65,True
